@@ -3,7 +3,6 @@
 ## Overview
 An interactive Power BI dashboard that analyzes the performance of a real estate agency, The Address Investments, across 1,000 properties, 1,500 clients, 100 agents, 2,000 transactions, and 5,000 property visits in 5 US cities. It covers the agency overview, property portfolio, sales performance, agent performance, client insights, and visits and conversion. The goal is to show where sales come from, which agents, properties, and clients drive them, and where the agency can improve conversion and revenue.
 
-![Landing Page](images/Landing_Page_1.png)
 
 ## Business Questions
 1. How much does the agency sell, and how do sales and transactions change month to month?
